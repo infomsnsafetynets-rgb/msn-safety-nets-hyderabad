@@ -44,7 +44,7 @@ export default function BalconySafetyNetsPage() {
       slug="balcony-safety-nets"
       heroHeadline={`Architectural Balcony Safety Nets Across ${SITE.city}`}
       heroSub={`Close parapet gaps and full balcony heights cleanly across ${SITE.serviceRegion}—preserving cross-breeze, natural daylight, and gated-society aesthetics.`}
-      imagePath="/images/mns-balcony-safety-net-hyderabad-1.webp"
+      imagePath="/images/msn-balcony-safety-net-hyderabad-1.webp"
       imageAlt="High-tensile balcony safety net mesh installed floor-to-ceiling across an apartment railing"
       relatedServices={[
         { title: "Balcony Invisible Grills", slug: "balcony-invisible-grills" },

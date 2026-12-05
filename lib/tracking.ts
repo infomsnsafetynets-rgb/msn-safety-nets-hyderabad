@@ -9,7 +9,7 @@ const TRACKED_ATTRIBUTION_KEYS = [
   "gclid",
 ] as const;
 
-const STORAGE_KEY = "mns_attribution_v1";
+const STORAGE_KEY = "msn_attribution_v1";
 
 export type AttributionParams = Partial<Record<(typeof TRACKED_ATTRIBUTION_KEYS)[number], string>>;
 

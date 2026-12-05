@@ -68,7 +68,7 @@ export default function TrackingProvider() {
         src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(loaderTag)}`}
         strategy="afterInteractive"
       />
-      <Script id="mns-analytics-bootstrap" strategy="afterInteractive">
+      <Script id="msn-analytics-bootstrap" strategy="afterInteractive">
         {bootstrapCode}
       </Script>
     </>

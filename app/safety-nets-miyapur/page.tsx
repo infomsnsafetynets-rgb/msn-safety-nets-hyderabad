@@ -45,7 +45,7 @@ export default function MiyapurPage() {
       solutionsHeading="Safety Barriers for Miyapur Apartments"
       ctaTitle="Ready to Childproof Your Miyapur Balcony?"
       ctaSubtitle="Call or WhatsApp our team for a free measurement anywhere in Miyapur—with zero hidden charges."
-      imageSrc="/images/mns-balcony-safety-net-hyderabad-2.webp"
+      imageSrc="/images/msn-balcony-safety-net-hyderabad-2.webp"
       imageAlt="Upper-floor concrete balcony enclosed seamlessly with tensioned polymer safety mesh"
       faqs={faqs}
       content={

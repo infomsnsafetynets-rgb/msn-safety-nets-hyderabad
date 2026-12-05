@@ -45,7 +45,7 @@ export default function BanjaraHillsPage() {
       solutionsHeading="Aesthetic Safety Options for Banjara Hills Homes"
       ctaTitle="Preserve Your Views & Property Aesthetics in Banjara Hills"
       ctaSubtitle="Arrange a discreet on-site consultation in Banjara Hills with SS316 cable and low-visibility netting samples."
-      imageSrc="/images/mns-invisible-grill-balcony-hyderabad-2.webp"
+      imageSrc="/images/msn-invisible-grill-balcony-hyderabad-2.webp"
       imageAlt="Compact aluminum perimeter tracks holding vertical SS316 invisible grill cables across a balcony"
       faqs={faqs}
       content={

@@ -45,7 +45,7 @@ export default function JubileeHillsPage() {
       solutionsHeading="Safety Solutions Suited for Jubilee Hills Properties"
       ctaTitle="Arrange a Private On-Site Survey in Jubilee Hills"
       ctaSubtitle="Our technicians bring SS316 cable and netting samples directly to your Jubilee Hills home for accurate measurement."
-      imageSrc="/images/mns-invisible-grill-balcony-hyderabad-1.webp"
+      imageSrc="/images/msn-invisible-grill-balcony-hyderabad-1.webp"
       imageAlt="Slim marine-grade SS316 invisible grill strands lined up neatly along an apartment balcony"
       faqs={faqs}
       content={

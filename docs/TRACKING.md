@@ -21,7 +21,7 @@ All third-party search verification tags and advertising/analytics scripts for *
 
 - **Safe No-Op Guarantee**: All helper calls (`trackPhoneClick`, `trackWhatsAppClick`, `trackFormSubmit`) return cleanly with zero runtime errors if `window.gtag` is not loaded.
 - **Unblocked Actions**: No consent banner blocks or disables `tel:` or `https://wa.me/` links.
-- **Attribution Persistence**: On initial load and route transitions, `captureAttributionFromUrl()` captures `utm_source`, `utm_medium`, `utm_campaign`, `utm_term`, `utm_content`, and `gclid` from `window.location.search` and stores them in `sessionStorage` (`mns_attribution_v1`) so inner-page conversions preserve landing campaign parameters.
+- **Attribution Persistence**: On initial load and route transitions, `captureAttributionFromUrl()` captures `utm_source`, `utm_medium`, `utm_campaign`, `utm_term`, `utm_content`, and `gclid` from `window.location.search` and stores them in `sessionStorage` (`msn_attribution_v1`) so inner-page conversions preserve landing campaign parameters.
 
 ---
 

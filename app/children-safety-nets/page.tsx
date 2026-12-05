@@ -44,7 +44,7 @@ export default function ChildrenSafetyNetsPage() {
       slug="children-safety-nets"
       heroHeadline={`Child-Safe Balcony & Staircase Netting in ${SITE.city}`}
       heroSub={`Smooth, tension-locked containment nets designed to shield toddlers across balconies, wide windows, and duplex stairwells in ${SITE.serviceRegion}.`}
-      imagePath="/images/mns-children-safety-net-hyderabad-1.webp"
+      imagePath="/images/msn-children-safety-net-hyderabad-1.webp"
       imageAlt="Smooth child protection safety netting anchored neatly along residential balcony balusters"
       relatedServices={[
         { title: "Balcony Safety Nets", slug: "balcony-safety-nets" },

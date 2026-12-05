@@ -45,7 +45,7 @@ export default function ClothHangersPage() {
       slug="cloth-hangers"
       heroHeadline={`Ceiling Pulley Cloth Hangers Across ${SITE.city}`}
       heroSub={`Clear wet drying stands off your veranda tiles across ${SITE.serviceRegion} using easy-hoist stainless steel ceiling rods sized for modern flats.`}
-      imagePath="/images/mns-balcony-safety-net-hyderabad-5.webp"
+      imagePath="/images/msn-balcony-safety-net-hyderabad-5.webp"
       imageAlt="Open residential balcony ceiling bay ready for ceiling-mounted pulley cloth hangers"
       relatedServices={[
         { title: "Pigeon Safety Nets", slug: "pigeon-safety-nets" },

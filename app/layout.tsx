@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     images: [
       {
-        url: "/images/mns-og-image.png",
+        url: "/images/msn-og-image.png",
         width: 1200,
         height: 630,
         type: "image/png",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
       },
     ],
   },
-  twitter: { card: "summary_large_image", images: ["/images/mns-og-image.png"] },
+  twitter: { card: "summary_large_image", images: ["/images/msn-og-image.png"] },
   robots: { index: true, follow: true },
   icons: {
     icon: [

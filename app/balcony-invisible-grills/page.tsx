@@ -45,7 +45,7 @@ export default function BalconyInvisibleGrillsPage() {
       slug="balcony-invisible-grills"
       heroHeadline={`Architectural SS316 Balcony Invisible Grills in ${SITE.city}`}
       heroSub={`Preserve wide lake, skyline, and courtyard views across ${SITE.serviceRegion} with slim 2mm marine-grade stainless cables anchored in rigid tracks.`}
-      imagePath="/images/mns-invisible-grill-balcony-hyderabad-1.webp"
+      imagePath="/images/msn-invisible-grill-balcony-hyderabad-1.webp"
       imageAlt="Marine-grade SS316 vertical invisible grill wires mounted tightly along a balcony parapet"
       relatedServices={[
         { title: "Window Invisible Grills", slug: "window-invisible-grills" },

@@ -22,7 +22,7 @@ export default function Logo({ tone = "on-light", size = "md", href = "/" }: Log
       }
     >
       <Image
-        src="/images/logo/mns-logo-PLACEHOLDER.svg"
+        src="/images/logo/msn-logo-PLACEHOLDER.svg"
         alt={`${SITE.name} — ${SITE.city}`}
         width={width}
         height={height}

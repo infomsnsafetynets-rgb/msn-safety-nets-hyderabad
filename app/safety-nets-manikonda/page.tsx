@@ -45,7 +45,7 @@ export default function ManikondaPage() {
       solutionsHeading="Safety Options Installed Across Manikonda"
       ctaTitle="Secure Your Manikonda Apartment Today"
       ctaSubtitle="Schedule a free on-site inspection in Manikonda with clear square-foot quotations before installation."
-      imageSrc="/images/mns-pet-safety-net-hyderabad-1.webp"
+      imageSrc="/images/msn-pet-safety-net-hyderabad-1.webp"
       imageAlt="Dense braided polymer pet safety netting anchored cleanly around all four balcony sides"
       faqs={faqs}
       content={

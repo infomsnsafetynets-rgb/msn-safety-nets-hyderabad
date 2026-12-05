@@ -52,7 +52,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 rounded-3xl overflow-hidden bg-[#FAFAFA] aspect-[4/3] border border-gray-200 shadow-lg relative">
               <Image
-                src="/images/mns-installation-team-hyderabad-2.webp"
+                src="/images/msn-installation-team-hyderabad-2.webp"
                 alt="Technicians inspecting balcony anchor hardware and perimeter cord tension"
                 width={1200}
                 height={900}

@@ -44,7 +44,7 @@ export default function GachibowliPage() {
       solutionsHeading="Popular Safety Installations in Gachibowli"
       ctaTitle="Need High-Rise Balcony Protection in Gachibowli?"
       ctaSubtitle="Book a free on-site measurement with our team—we bring nylon, HDPE, and SS316 cable samples straight to your Gachibowli apartment."
-      imageSrc="/images/mns-balcony-safety-net-hyderabad-1.webp"
+      imageSrc="/images/msn-balcony-safety-net-hyderabad-1.webp"
       imageAlt="High-tensile translucent safety mesh rigged tightly from balcony railing to concrete ceiling"
       faqs={faqs}
       content={

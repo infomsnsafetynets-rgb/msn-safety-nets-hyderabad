@@ -45,7 +45,7 @@ export default function PigeonSafetyNetsPage() {
       slug="pigeon-safety-nets"
       heroHeadline={`Humane Pigeon Control & Anti-Bird Nets in ${SITE.city}`}
       heroSub={`Keep drying areas, AC vents, and recessed window sills spotless across ${SITE.serviceRegion} using taut, weather-tested pigeon exclusion mesh.`}
-      imagePath="/images/mns-pigeon-safety-net-hyderabad-1.webp"
+      imagePath="/images/msn-pigeon-safety-net-hyderabad-1.webp"
       imageAlt="Fine low-visibility pigeon exclusion net covering a concrete utility balcony opening"
       relatedServices={[
         { title: "Cloth Hangers", slug: "cloth-hangers" },

@@ -35,7 +35,7 @@ export function buildMetadata({
       type: "website",
       images: [
         {
-          url: `${SITE.url}/images/mns-og-image.png`,
+          url: `${SITE.url}/images/msn-og-image.png`,
           width: 1200,
           height: 630,
           alt: `${SITE.name} - ${title}`,
@@ -46,7 +46,7 @@ export function buildMetadata({
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: [`${SITE.url}/images/mns-og-image.png`],
+      images: [`${SITE.url}/images/msn-og-image.png`],
     },
     robots: {
       index: true,

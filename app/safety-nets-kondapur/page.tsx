@@ -44,7 +44,7 @@ export default function KondapurPage() {
       solutionsHeading="Safety Solutions Tailored for Kondapur Homes"
       ctaTitle="Protect Your Family Balcony in Kondapur"
       ctaSubtitle={`Reach ${SITE.name} for a free on-site measurement in Kondapur and compare net and SS316 invisible grill samples in person.`}
-      imageSrc="/images/mns-children-safety-net-hyderabad-1.webp"
+      imageSrc="/images/msn-children-safety-net-hyderabad-1.webp"
       imageAlt="Tightly fastened protective child safety netting spanning horizontal balcony rail bars"
       faqs={faqs}
       content={

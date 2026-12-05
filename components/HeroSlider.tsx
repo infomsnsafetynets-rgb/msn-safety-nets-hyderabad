@@ -7,13 +7,13 @@ import { CLAIMS, getWarrantyLabel } from "@/lib/data/claims";
 import { OFFER, isOfferActive } from "@/lib/data/offers";
 
 const SLIDES = [
-  { id: 1, tag: "Balcony Nets", imagePath: "/images/mns-balcony-safety-net-hyderabad-1.webp", alt: "Tightly tensioned translucent balcony safety mesh fitted across an apartment veranda" },
-  { id: 2, tag: "Balcony Invisible Grills", imagePath: "/images/mns-invisible-grill-balcony-hyderabad-1.webp", alt: "Slim SS316 stainless steel wires arranged vertically along a residential balcony" },
-  { id: 3, tag: "Window Invisible Grills", imagePath: "/images/mns-invisible-grill-window-hyderabad-1.webp", alt: "Thin nylon-sheathed SS316 window safety cables mounted beside sliding glass" },
-  { id: 4, tag: "Pigeon Control Mesh", imagePath: "/images/mns-pigeon-safety-net-hyderabad-1.webp", alt: "Fine anti-bird safety net enclosing a balcony soffit and utility wall" },
-  { id: 5, tag: "Child Stair & Balcony Nets", imagePath: "/images/mns-children-safety-net-hyderabad-1.webp", alt: "High-tensile safety mesh spanning open railing bars on a residential balcony" },
-  { id: 6, tag: "Pet Balcony Nets", imagePath: "/images/mns-pet-safety-net-hyderabad-1.webp", alt: "Full-height braided polymer balcony net enclosure suited for indoor pets" },
-  { id: 7, tag: "Fitment Crew", imagePath: "/images/mns-installation-team-hyderabad-1.webp", alt: "Technicians tensioning safety netting along a residential apartment facade" },
+  { id: 1, tag: "Balcony Nets", imagePath: "/images/msn-balcony-safety-net-hyderabad-1.webp", alt: "Tightly tensioned translucent balcony safety mesh fitted across an apartment veranda" },
+  { id: 2, tag: "Balcony Invisible Grills", imagePath: "/images/msn-invisible-grill-balcony-hyderabad-1.webp", alt: "Slim SS316 stainless steel wires arranged vertically along a residential balcony" },
+  { id: 3, tag: "Window Invisible Grills", imagePath: "/images/msn-invisible-grill-window-hyderabad-1.webp", alt: "Thin nylon-sheathed SS316 window safety cables mounted beside sliding glass" },
+  { id: 4, tag: "Pigeon Control Mesh", imagePath: "/images/msn-pigeon-safety-net-hyderabad-1.webp", alt: "Fine anti-bird safety net enclosing a balcony soffit and utility wall" },
+  { id: 5, tag: "Child Stair & Balcony Nets", imagePath: "/images/msn-children-safety-net-hyderabad-1.webp", alt: "High-tensile safety mesh spanning open railing bars on a residential balcony" },
+  { id: 6, tag: "Pet Balcony Nets", imagePath: "/images/msn-pet-safety-net-hyderabad-1.webp", alt: "Full-height braided polymer balcony net enclosure suited for indoor pets" },
+  { id: 7, tag: "Fitment Crew", imagePath: "/images/msn-installation-team-hyderabad-1.webp", alt: "Technicians tensioning safety netting along a residential apartment facade" },
 ];
 
 const SLIDE_INTERVAL_MS = 3800;

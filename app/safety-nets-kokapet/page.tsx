@@ -45,7 +45,7 @@ export default function KokapetPage() {
       solutionsHeading="High-Rise Safety Options in Kokapet"
       ctaTitle="Equip Your Kokapet High-Rise Flat Safely"
       ctaSubtitle="Schedule a free on-site survey in Kokapet—we bring SS316 cable and UV-stabilized netting samples directly to your apartment."
-      imageSrc="/images/mns-invisible-grill-window-hyderabad-1.webp"
+      imageSrc="/images/msn-invisible-grill-window-hyderabad-1.webp"
       imageAlt="Nylon-sheathed SS316 invisible grill cables mounted across a wide apartment window bay"
       faqs={faqs}
       content={

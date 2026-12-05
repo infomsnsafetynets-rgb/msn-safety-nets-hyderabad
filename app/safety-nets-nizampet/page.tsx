@@ -44,7 +44,7 @@ export default function NizampetPage() {
       solutionsHeading="Safety Solutions for Nizampet Residents"
       ctaTitle="Keep Your Nizampet Balcony Clean & Safe"
       ctaSubtitle="Call or WhatsApp our team for a free on-site measurement in Nizampet with clear square-foot pricing."
-      imageSrc="/images/mns-pigeon-safety-net-hyderabad-2.webp"
+      imageSrc="/images/msn-pigeon-safety-net-hyderabad-2.webp"
       imageAlt="Zero-gap pigeon exclusion mesh stretched firmly across an exterior concrete bay"
       faqs={faqs}
       content={

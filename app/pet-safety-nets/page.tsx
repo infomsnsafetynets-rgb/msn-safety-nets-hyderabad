@@ -45,7 +45,7 @@ export default function PetSafetyNetsPage() {
       slug="pet-safety-nets"
       heroHeadline={`Cat & Dog Balcony Protection Nets in ${SITE.city}`}
       heroSub={`Close-spaced anchor networks engineered for curious cats and small-to-medium dogs in upper-floor flats across ${SITE.serviceRegion}.`}
-      imagePath="/images/mns-pet-safety-net-hyderabad-1.webp"
+      imagePath="/images/msn-pet-safety-net-hyderabad-1.webp"
       imageAlt="Reinforced braided pet safety net securing a high-rise balcony perimeter edge-to-edge"
       relatedServices={[
         { title: "Balcony Safety Nets", slug: "balcony-safety-nets" },

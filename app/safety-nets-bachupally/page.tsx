@@ -45,7 +45,7 @@ export default function BachupallyPage() {
       solutionsHeading="Safety Options for Bachupally Apartments"
       ctaTitle="Moving Into a New Flat in Bachupally?"
       ctaSubtitle="Book a free site visit before or right after handover—we measure balconies and windows and share a clear quote."
-      imageSrc="/images/mns-balcony-safety-net-hyderabad-3.webp"
+      imageSrc="/images/msn-balcony-safety-net-hyderabad-3.webp"
       imageAlt="Weather-stabilized copolymer balcony netting tensioned cleanly across an open residential veranda"
       faqs={faqs}
       content={

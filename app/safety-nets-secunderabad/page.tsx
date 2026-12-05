@@ -45,7 +45,7 @@ export default function SecunderabadPage() {
       solutionsHeading="Safety Solutions Across Secunderabad"
       ctaTitle="Book a Free Site Survey Anywhere in Secunderabad"
       ctaSubtitle={`Call or WhatsApp ${SITE.name} at ${SITE.phoneDisplay} for on-site measurements and clear itemized quotes in Secunderabad.`}
-      imageSrc="/images/mns-balcony-safety-net-hyderabad-4.webp"
+      imageSrc="/images/msn-balcony-safety-net-hyderabad-4.webp"
       imageAlt="Multi-bay residential parapet covered with tightly tensioned perimeter safety netting"
       faqs={faqs}
       content={

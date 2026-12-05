@@ -45,7 +45,7 @@ export default function WindowInvisibleGrillsPage() {
       slug="window-invisible-grills"
       heroHeadline={`Sleek SS316 Window Invisible Grills in ${SITE.city}`}
       heroSub={`Custom-mounted window safety cables engineered for French sliders, bedroom bays, and staircase voids across ${SITE.serviceRegion}.`}
-      imagePath="/images/mns-invisible-grill-window-hyderabad-1.webp"
+      imagePath="/images/msn-invisible-grill-window-hyderabad-1.webp"
       imageAlt="Slim SS316 nylon-sheathed invisible grill strands tensioned inside an apartment window bay"
       relatedServices={[
         { title: "Balcony Invisible Grills", slug: "balcony-invisible-grills" },

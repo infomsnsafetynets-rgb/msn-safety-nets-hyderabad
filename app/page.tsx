@@ -22,31 +22,31 @@ export const metadata: Metadata = {
 
 const SERVICE_IMAGES: Record<string, { path: string; alt: string }> = {
   "balcony-safety-nets": {
-    path: "/images/mns-balcony-safety-net-hyderabad-1.webp",
+    path: "/images/msn-balcony-safety-net-hyderabad-1.webp",
     alt: "High-tensile translucent balcony safety mesh fitted floor-to-ceiling on a residential apartment",
   },
   "children-safety-nets": {
-    path: "/images/mns-children-safety-net-hyderabad-1.webp",
+    path: "/images/msn-children-safety-net-hyderabad-1.webp",
     alt: "Fine-aperture protective safety netting fastened along open apartment railing bars",
   },
   "pet-safety-nets": {
-    path: "/images/mns-pet-safety-net-hyderabad-1.webp",
+    path: "/images/msn-pet-safety-net-hyderabad-1.webp",
     alt: "Reinforced braided polymer balcony enclosure securing open railing height for pets",
   },
   "pigeon-safety-nets": {
-    path: "/images/mns-pigeon-safety-net-hyderabad-1.webp",
+    path: "/images/msn-pigeon-safety-net-hyderabad-1.webp",
     alt: "Low-visibility bird barrier netting spanning a concrete balcony and utility overhang",
   },
   "balcony-invisible-grills": {
-    path: "/images/mns-invisible-grill-balcony-hyderabad-1.webp",
+    path: "/images/msn-invisible-grill-balcony-hyderabad-1.webp",
     alt: "Vertical SS316 marine stainless steel cables tensioned inside balcony aluminum tracks",
   },
   "window-invisible-grills": {
-    path: "/images/mns-invisible-grill-window-hyderabad-1.webp",
+    path: "/images/msn-invisible-grill-window-hyderabad-1.webp",
     alt: "Slim nylon-coated SS316 window safety grill fitted neatly across sliding shutters",
   },
   "cloth-hangers": {
-    path: "/images/mns-balcony-safety-net-hyderabad-5.webp",
+    path: "/images/msn-balcony-safety-net-hyderabad-5.webp",
     alt: "Open apartment utility balcony suitable for pulley-operated stainless steel cloth hangers",
   },
 };
@@ -224,7 +224,7 @@ export default function HomePage() {
 
             <div className="lg:col-span-6 relative rounded-3xl overflow-hidden aspect-[4/3] shadow-xl border border-gray-200">
               <Image
-                src="/images/mns-installation-team-hyderabad-1.webp"
+                src="/images/msn-installation-team-hyderabad-1.webp"
                 alt="Technicians measuring and stringing perimeter safety netting along a residential balcony"
                 fill
                 className="object-cover"
@@ -264,12 +264,12 @@ export default function HomePage() {
 
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {[
-              { src: "/images/mns-balcony-safety-net-hyderabad-1.webp", tag: "Balcony Safety Nets", alt: "Tensioned polymer safety mesh enclosing a residential balcony opening" },
-              { src: "/images/mns-invisible-grill-balcony-hyderabad-1.webp", tag: "Balcony Invisible Grills", alt: "Close-spaced vertical SS316 marine steel balcony invisible grill cables" },
-              { src: "/images/mns-invisible-grill-window-hyderabad-1.webp", tag: "Window Invisible Grills", alt: "Slim window invisible grill profile aligned beside residential glass panes" },
-              { src: "/images/mns-pigeon-safety-net-hyderabad-1.webp", tag: "Pigeon Safety Nets", alt: "Discreet anti-bird barrier mesh mounted across an open concrete facade" },
-              { src: "/images/mns-pet-safety-net-hyderabad-1.webp", tag: "Pet Safety Nets", alt: "Taut polymer balcony safety net built to keep indoor cats and dogs enclosed" },
-              { src: "/images/mns-children-safety-net-hyderabad-1.webp", tag: "Children Safety Nets", alt: "Protective smooth safety net spanning apartment balcony balusters" },
+              { src: "/images/msn-balcony-safety-net-hyderabad-1.webp", tag: "Balcony Safety Nets", alt: "Tensioned polymer safety mesh enclosing a residential balcony opening" },
+              { src: "/images/msn-invisible-grill-balcony-hyderabad-1.webp", tag: "Balcony Invisible Grills", alt: "Close-spaced vertical SS316 marine steel balcony invisible grill cables" },
+              { src: "/images/msn-invisible-grill-window-hyderabad-1.webp", tag: "Window Invisible Grills", alt: "Slim window invisible grill profile aligned beside residential glass panes" },
+              { src: "/images/msn-pigeon-safety-net-hyderabad-1.webp", tag: "Pigeon Safety Nets", alt: "Discreet anti-bird barrier mesh mounted across an open concrete facade" },
+              { src: "/images/msn-pet-safety-net-hyderabad-1.webp", tag: "Pet Safety Nets", alt: "Taut polymer balcony safety net built to keep indoor cats and dogs enclosed" },
+              { src: "/images/msn-children-safety-net-hyderabad-1.webp", tag: "Children Safety Nets", alt: "Protective smooth safety net spanning apartment balcony balusters" },
             ].map((item) => (
               <div
                 key={item.tag}

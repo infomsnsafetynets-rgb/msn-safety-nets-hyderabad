@@ -45,7 +45,7 @@ export default function KukatpallyPage() {
       solutionsHeading="Safety Net & Grill Services in Kukatpally"
       ctaTitle="Schedule a Free Measurement in Kukatpally"
       ctaSubtitle="From standalone apartment buildings to gated communities across Kukatpally, our team measures on-site with zero obligation."
-      imageSrc="/images/mns-invisible-grill-panoramic-hyderabad-1.webp"
+      imageSrc="/images/msn-invisible-grill-panoramic-hyderabad-1.webp"
       imageAlt="Floor-to-ceiling apartment window bay shielded with tensioned SS316 invisible grill wires"
       faqs={faqs}
       content={

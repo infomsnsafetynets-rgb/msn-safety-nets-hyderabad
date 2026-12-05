@@ -45,7 +45,7 @@ export default function MadhapurPage() {
       solutionsHeading="Safety Net & Grill Options for Madhapur Homes"
       ctaTitle="Looking for Pigeon or Balcony Nets in Madhapur?"
       ctaSubtitle={`Call or WhatsApp ${SITE.name} for a free site measurement across Madhapur and receive a clear, itemized quote.`}
-      imageSrc="/images/mns-pigeon-safety-net-hyderabad-1.webp"
+      imageSrc="/images/msn-pigeon-safety-net-hyderabad-1.webp"
       imageAlt="Low-visibility anti-bird barrier mesh enclosing a residential apartment balcony"
       faqs={faqs}
       content={
