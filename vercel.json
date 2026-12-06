@@ -12,12 +12,6 @@
   ],
   "redirects": [
     {
-      "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.msnsafetynets.in" }],
-      "destination": "https://msnsafetynets.in/$1",
-      "permanent": true
-    },
-    {
       "source": "/index",
       "destination": "/",
       "permanent": true

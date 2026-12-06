@@ -4,18 +4,6 @@ const nextConfig: NextConfig = {
   // Compress responses
   compress: true,
 
-  // Redirect www to apex domain
-  async redirects() {
-    return [
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: "www.msnsafetynets.in" }],
-        destination: "https://msnsafetynets.in/:path*",
-        permanent: true,
-      },
-    ];
-  },
-
   // Power optimal headers for performance & security
   async headers() {
     return [
