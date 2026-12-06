@@ -304,7 +304,7 @@ export default function HomePage() {
               Home Visits Across {LOCATIONS.length} {SITE.serviceRegion} Corridors
             </h2>
             <p className="mt-2 text-[#4B5563] max-w-xl mx-auto text-sm leading-relaxed">
-              Our mobile technicians reach apartments, gated villas, and offices across West, Central, North Hyderabad, and Secunderabad.
+              Our mobile technicians reach apartments, gated villas, and offices across West, East, Central, North Hyderabad, and Secunderabad.
             </p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3.5">

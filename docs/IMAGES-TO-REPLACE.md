@@ -8,21 +8,21 @@ Every photographic asset below was inherited as a temporary reference, cropped/r
 | :--- | :--- |
 | `public/images/msn-balcony-safety-net-hyderabad-1.webp` | Home Hero Slide 1, Home Service Card, Home Gallery Grid, `/balcony-safety-nets`, `/gallery`, `/safety-nets-gachibowli` |
 | `public/images/msn-balcony-safety-net-hyderabad-2.webp` | `/gallery`, `/safety-nets-miyapur` |
-| `public/images/msn-balcony-safety-net-hyderabad-3.webp` | `/gallery`, `/safety-nets-bachupally` |
+| `public/images/msn-balcony-safety-net-hyderabad-3.webp` | `/gallery`, `/safety-nets-bachupally`, `/safety-nets-kompally` |
 | `public/images/msn-balcony-safety-net-hyderabad-4.webp` | `/gallery`, `/safety-nets-secunderabad` |
 | `public/images/msn-balcony-safety-net-hyderabad-5.webp` | `/gallery`, `/cloth-hangers` *(temporary until real cloth hanger photo supplied)*, `/safety-nets-kharmanghat` |
 | `public/images/msn-invisible-grill-balcony-hyderabad-1.webp` | Home Hero Slide 2, Home Service Card, Home Gallery Grid, `/balcony-invisible-grills`, `/gallery`, `/safety-nets-jubilee-hills` |
 | `public/images/msn-invisible-grill-balcony-hyderabad-2.webp` | `/gallery`, `/safety-nets-banjara-hills` |
 | `public/images/msn-invisible-grill-window-hyderabad-1.webp` | Home Hero Slide 3, Home Service Card, Home Gallery Grid, `/window-invisible-grills`, `/gallery`, `/safety-nets-kokapet` |
-| `public/images/msn-invisible-grill-window-hyderabad-2.webp` | `/gallery` |
+| `public/images/msn-invisible-grill-window-hyderabad-2.webp` | `/gallery`, `/safety-nets-begumpet` |
 | `public/images/msn-invisible-grill-track-hyderabad-1.webp` | `/gallery` |
-| `public/images/msn-invisible-grill-panoramic-hyderabad-1.webp` | `/gallery`, `/safety-nets-kukatpally` |
+| `public/images/msn-invisible-grill-panoramic-hyderabad-1.webp` | `/gallery`, `/safety-nets-kukatpally`, `/safety-nets-hitec-city` |
 | `public/images/msn-children-safety-net-hyderabad-1.webp` | Home Hero Slide 5, Home Service Card, Home Gallery Grid, `/children-safety-nets`, `/gallery`, `/safety-nets-kondapur` |
 | `public/images/msn-children-safety-net-hyderabad-2.webp` | `/gallery` |
 | `public/images/msn-pet-safety-net-hyderabad-1.webp` | Home Hero Slide 6, Home Service Card, Home Gallery Grid, `/pet-safety-nets`, `/gallery`, `/safety-nets-manikonda` |
 | `public/images/msn-pigeon-safety-net-hyderabad-1.webp` | Home Hero Slide 4, Home Service Card, Home Gallery Grid, `/pigeon-safety-nets`, `/gallery`, `/safety-nets-madhapur` |
 | `public/images/msn-pigeon-safety-net-hyderabad-2.webp` | `/gallery`, `/safety-nets-nizampet` |
-| `public/images/msn-pigeon-safety-net-hyderabad-3.webp` | `/gallery` |
+| `public/images/msn-pigeon-safety-net-hyderabad-3.webp` | `/gallery`, `/safety-nets-uppal` |
 | `public/images/msn-installation-team-hyderabad-1.webp` | Home Hero Slide 7, Home About Snapshot, `/gallery` |
 | `public/images/msn-installation-team-hyderabad-2.webp` | `/about-us` |
 

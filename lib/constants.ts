@@ -70,7 +70,7 @@ export const SERVICES = [
   },
 ] as const;
 
-// 13 launch service areas in Hyderabad & Secunderabad (SERVICE AREAS only, never branches or offices)
+// 17 service areas in Hyderabad & Secunderabad (SERVICE AREAS only, never branches or offices)
 export const LOCATIONS = [
   {
     slug: "safety-nets-kharmanghat",
@@ -137,20 +137,36 @@ export const LOCATIONS = [
     area: "Secunderabad",
     desc: "Veranda pigeon nets, balcony safety mesh, and SS316 cable grills serving Secunderabad localities.",
   },
+  {
+    slug: "safety-nets-kompally",
+    area: "Kompally",
+    desc: "Duplex terrace netting, gated villa balcony nets, pigeon mesh, and SS316 invisible grills in Kompally.",
+  },
+  {
+    slug: "safety-nets-uppal",
+    area: "Uppal",
+    desc: "Balcony fall protection, utility pigeon screens, ceiling cloth hangers, and window grills across Uppal.",
+  },
+  {
+    slug: "safety-nets-hitec-city",
+    area: "HITEC City",
+    desc: "High-rise balcony safety nets, SS316 invisible grills, and pet barriers for apartments in HITEC City.",
+  },
+  {
+    slug: "safety-nets-begumpet",
+    area: "Begumpet",
+    desc: "Balcony safety netting, veranda pigeon exclusion, and SS316 cable grills for homes in Begumpet.",
+  },
 ] as const;
 
 export const EXTRA_SERVICE_LOCALITIES = [
-  "Hitech City",
   "Nallagandla",
   "Tellapur",
   "Chandanagar",
-  "Kompally",
-  "Begumpet",
   "Ameerpet",
   "Somajiguda",
   "Attapur",
   "Tolichowki",
-  "Uppal",
   "LB Nagar",
   "Sainikpuri",
   "Alwal",
@@ -222,7 +238,7 @@ export const FITMENT_PILLARS = [
     code: "04",
     title: "Hyderabad & Secunderabad Coverage",
     detail:
-      "From West Hyderabad high-rises to Secunderabad verandas, our team schedules visits directly across 12+ local neighborhoods.",
+      "From West Hyderabad high-rises to North and East residential belts, our team schedules visits directly across 17 service zones.",
   },
 ] as const;
 

@@ -8,7 +8,7 @@ import CTABanner from "@/components/CTABanner";
 
 export const metadata = buildMetadata({
   title: `${SITE.city} & Secunderabad Service Areas`,
-  description: `On-site safety net, ceiling cloth hanger, and SS316 invisible grill coverage across 13 Hyderabad and Secunderabad hubs including Kharmanghat.`,
+  description: `Safety net, cloth hanger, and SS316 invisible grill coverage across 17 Hyderabad & Secunderabad areas including Kompally, Uppal, HITEC City & Begumpet.`,
   path: "/areas",
   keywords: [
     "hyderabad safety net service areas",
@@ -43,7 +43,7 @@ export default function AreasHubPage() {
         </div>
       </section>
 
-      {/* Core 12 Locality Guides */}
+      {/* Primary Locality Guides */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <div className="max-w-2xl mb-10">

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SERVICES } from "@/lib/constants";
-import { SITE } from "@/lib/data/site";
+import { SITE, buildWhatsAppUrl } from "@/lib/data/site";
 import { getWarrantyLabel } from "@/lib/data/claims";
 import Breadcrumb from "@/components/Breadcrumb";
 import CTABanner from "@/components/CTABanner";
@@ -94,10 +94,10 @@ export default function LocationPageTemplate({
                 {heroSub ??
                   `On-site balcony netting, child and pet barriers, pigeon mesh, and SS316 invisible grills across ${area}.`}
               </p>
-              <div className="flex flex-col sm:flex-row gap-3.5">
+              <div className="flex flex-col sm:flex-row flex-wrap gap-3.5">
                 <a
                   href={SITE.phoneHref}
-                  className="inline-flex items-center justify-center gap-2 px-7 py-4 text-white font-bold text-base md:text-lg rounded-xl shadow-[0_8px_25px_rgba(181,71,45,0.35)] hover:scale-105 transition-all"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-white font-bold text-base rounded-xl shadow-[0_8px_25px_rgba(181,71,45,0.35)] hover:scale-105 transition-all"
                   style={{
                     background: "linear-gradient(135deg, #B5472D, #8F3822)",
                   }}
@@ -105,9 +105,17 @@ export default function LocationPageTemplate({
                 >
                   Dial {SITE.phoneDisplay}
                 </a>
+                <a
+                  href={buildWhatsAppUrl(`Hello ${SITE.name}, I would like to book a free measurement visit in ${area}, ${SITE.city}.`)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#25D366] hover:bg-[#1FB858] text-[#141920] font-bold text-base rounded-xl shadow-md hover:scale-105 transition-all"
+                >
+                  WhatsApp Us
+                </a>
                 <Link
                   href="/contact#quote-form"
-                  className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-white text-[#2B2F36] hover:bg-[#F4E8D8] font-bold text-base md:text-lg rounded-xl transition-all"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white text-[#2B2F36] hover:bg-[#F4E8D8] font-bold text-base rounded-xl transition-all"
                 >
                   Book Site Visit
                 </Link>
@@ -151,7 +159,7 @@ export default function LocationPageTemplate({
           <h2 className="font-heading text-xl font-bold text-[#2B2F36] mb-6 text-center tracking-tight">
             {solutionsHeading ?? `Services Available in ${area}`}
           </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-3">
             {SERVICES.map((s) => (
               <Link
                 key={s.slug}
