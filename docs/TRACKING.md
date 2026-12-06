@@ -1,6 +1,6 @@
 # Analytics, Verification & Conversion Tracking Guide
 
-All third-party search verification tags and advertising/analytics scripts for **MSN Safety Nets** are environment-driven and **disabled by default** until the client supplies real account IDs. No inherited verification files, GA4 IDs, or Google Ads tags remain anywhere in the repository.
+The primary Google tag container (`GTM-MPMNPL5D`) is loaded once in `app/layout.tsx` inside `<head>`. Additional optional GA4/Ads config IDs (`NEXT_PUBLIC_GA4_ID`, `NEXT_PUBLIC_ADS_ID`) remain environment-driven in `components/TrackingProvider.tsx` without injecting a duplicate Google tag loader.
 
 ---
 
@@ -9,9 +9,10 @@ All third-party search verification tags and advertising/analytics scripts for *
 | Variable | Status | Effect When Non-Empty |
 | :--- | :--- | :--- |
 | `NEXT_PUBLIC_SITE_URL` | `https://msnsafetynets.in` | Base URL for canonicals, Open Graph, `robots.ts`, `sitemap.ts`, and JSON-LD `@id` |
-| `NEXT_PUBLIC_GSC_VERIFICATION` | **PENDING** | Emits `<meta name="google-site-verification" content="..." />` via `app/layout.tsx` |
-| `NEXT_PUBLIC_GA4_ID` | **PENDING** | Loads `googletagmanager.com/gtag/js` (`afterInteractive`) + configures GA4 property (`G-...`) |
-| `NEXT_PUBLIC_ADS_ID` | **PENDING** | Configures Google Ads conversion tag (`AW-...`) alongside `gtag` |
+| `NEXT_PUBLIC_GSC_VERIFICATION` | **ACTIVE** | Verified in `app/layout.tsx` (`kd4nGPhUnIodBdMqvgJ-4SVHnKd-RTsVEmolmP3f4Mc`) + `public/googlef268b1d8374e8031.html` |
+| `GTM-MPMNPL5D` | **ACTIVE** | Primary Google tag loaded once in `app/layout.tsx` `<head>` |
+| `NEXT_PUBLIC_GA4_ID` | **OPTIONAL** | Configures extra GA4 property (`G-...`) via `TrackingProvider.tsx` |
+| `NEXT_PUBLIC_ADS_ID` | **OPTIONAL** | Configures extra Google Ads conversion tag (`AW-...`) via `TrackingProvider.tsx` |
 
 > Never commit `.env` or `.env.local` (both are covered by `.env*` in `.gitignore`). Keep placeholder templates in `.env.example` only.
 

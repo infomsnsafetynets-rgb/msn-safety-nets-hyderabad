@@ -46,31 +46,24 @@ export default function TrackingProvider() {
     return () => document.removeEventListener("click", handleAnchorClick);
   }, []);
 
-  const loaderTag = MEASUREMENT_GA4 || CONVERSION_ADS;
-  if (!loaderTag) {
+  const tagIds = [MEASUREMENT_GA4, CONVERSION_ADS].filter(Boolean);
+  if (tagIds.length === 0) {
     return null;
   }
 
-  const tagIds = [MEASUREMENT_GA4, CONVERSION_ADS].filter(Boolean);
-  const bootstrapCode = `
+  const configCode = `
     (function(ids){
       var d = (window.dataLayer = window.dataLayer || []);
-      function pushArg(){ d.push(arguments); }
-      window.gtag = pushArg;
-      pushArg('js', new Date());
-      for (var i = 0; i < ids.length; i++) { pushArg('config', ids[i]); }
+      if (typeof window.gtag !== "function") {
+        window.gtag = function(){ d.push(arguments); };
+      }
+      for (var i = 0; i < ids.length; i++) { window.gtag('config', ids[i]); }
     })(${JSON.stringify(tagIds)});
   `;
 
   return (
-    <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(loaderTag)}`}
-        strategy="afterInteractive"
-      />
-      <Script id="msn-analytics-bootstrap" strategy="afterInteractive">
-        {bootstrapCode}
-      </Script>
-    </>
+    <Script id="msn-analytics-config" strategy="afterInteractive">
+      {configCode}
+    </Script>
   );
 }

@@ -85,6 +85,9 @@ export function inferContextFromPathname(pathname: string): { service?: string; 
     "balcony-invisible-grills",
     "window-invisible-grills",
     "cloth-hangers",
+    "pigeon-bird-spikes",
+    "sports-nets",
+    "cricket-practice-nets",
   ];
   if (knownServices.includes(slug)) {
     return { service: slug };
