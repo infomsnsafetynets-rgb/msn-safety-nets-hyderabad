@@ -24,7 +24,7 @@ export default function Footer() {
   const expiryLabel = getOfferEndDateDisplay();
 
   return (
-    <footer className="bg-[#2B2F36] text-gray-200 pb-16 md:pb-0">
+    <footer className="bg-[#2B2F36] text-gray-200">
       {/* Upper Survey Bar */}
       <div className="bg-black/20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-5">
