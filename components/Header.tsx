@@ -57,7 +57,7 @@ export default function Header() {
       }`}
     >
       {showOfferBanner && (
-        <div className="bg-[#2B2F36] text-white text-xs py-2 px-3 border-b border-black/20">
+        <div className="hidden md:block bg-[#2B2F36] text-white text-xs py-2 px-3 border-b border-black/20">
           <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-center">
             <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#B5472D] text-white font-bold tracking-wide">
               {OFFER.title}
@@ -230,8 +230,8 @@ export default function Header() {
               <Logo tone="on-light" size="sm" />
             </div>
             <div className="flex items-center justify-between px-3 py-2 bg-[#F4E8D8] rounded-xl text-[12px] font-semibold text-[#2B2F36]">
-              <span>{SITE.serviceRegion}</span>
-              <span className="text-[#8F3822] font-bold">Free Measurement</span>
+              <span>{showOfferBanner ? `${OFFER.title} ${OFFER.subtitle}` : SITE.serviceRegion}</span>
+              <span className="text-[#8F3822] font-bold shrink-0 ml-2">Free Survey</span>
             </div>
 
             {PRIMARY_NAV.map((entry) => (

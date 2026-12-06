@@ -2,6 +2,7 @@ import Link from "next/link";
 import { SERVICES, LOCATIONS } from "@/lib/constants";
 import { SITE } from "@/lib/data/site";
 import { getWarrantyLabel } from "@/lib/data/claims";
+import { OFFER, isOfferActive, getOfferEndDateDisplay } from "@/lib/data/offers";
 import Logo from "@/components/Logo";
 
 const INFO_ROUTES = [
@@ -19,6 +20,8 @@ const INFO_ROUTES = [
 export default function Footer() {
   const currentYear = new Date().getFullYear();
   const warrantyTitle = getWarrantyLabel();
+  const offerActive = isOfferActive();
+  const expiryLabel = getOfferEndDateDisplay();
 
   return (
     <footer className="bg-[#2B2F36] text-gray-200 pb-16 md:pb-0">
@@ -26,6 +29,17 @@ export default function Footer() {
       <div className="bg-black/20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-5">
           <div>
+            {offerActive && (
+              <div className="inline-flex flex-wrap items-center gap-2 mb-2.5">
+                <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#B5472D] text-white text-xs font-bold tracking-wide">
+                  {OFFER.title}
+                </span>
+                <span className="text-xs font-semibold text-[#F4E8D8]">
+                  {OFFER.subtitle}
+                  {expiryLabel ? ` (until ${expiryLabel})` : ""}
+                </span>
+              </div>
+            )}
             <p className="font-heading text-white font-bold text-xl tracking-tight">
               Book your complimentary home inspection visit
             </p>
