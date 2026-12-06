@@ -23,7 +23,9 @@ const bodyFont = DM_Sans({
   display: "swap",
 });
 
-const gscVerificationToken = (process.env.NEXT_PUBLIC_GSC_VERIFICATION || "").trim();
+const gscVerificationToken = (
+  process.env.NEXT_PUBLIC_GSC_VERIFICATION || "kd4nGPhUnIodBdMqvgJ-4SVHnKd-RTsVEmolmP3f4Mc"
+).trim();
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
