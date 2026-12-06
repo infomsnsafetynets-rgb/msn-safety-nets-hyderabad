@@ -69,8 +69,8 @@ export default function HeroSlider() {
         );
       })}
 
-      {/* Charcoal & warm gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#2B2F36]/95 via-[#2B2F36]/75 to-[#2B2F36]/45 z-20 pointer-events-none" />
+      {/* Lighter charcoal gradient overlay so installation photos stay clear while keeping text readable */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#2B2F36]/80 via-[#2B2F36]/45 to-[#2B2F36]/15 z-20 pointer-events-none" />
 
       {/* Prev / Next Controls */}
       <button
@@ -137,7 +137,7 @@ export default function HeroSlider() {
             <span className="text-[#F4E8D8]">{SITE.city}</span>
           </h1>
 
-          <p className="text-base sm:text-lg md:text-xl text-gray-200 mb-8 leading-relaxed font-normal">
+          <p className="text-base sm:text-lg md:text-xl text-white/95 mb-8 leading-relaxed font-normal drop-shadow-xs">
             Protect kids, pets, and open balconies with UV-treated polymer netting, humane pigeon barriers, and sleek SS316 stainless steel window &amp; balcony invisible grills.
           </p>
 
