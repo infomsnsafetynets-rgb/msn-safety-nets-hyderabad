@@ -159,7 +159,7 @@ export default function LocationPageTemplate({
           <h2 className="font-heading text-xl font-bold text-[#2B2F36] mb-6 text-center tracking-tight">
             {solutionsHeading ?? `Services Available in ${area}`}
           </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
             {SERVICES.map((s) => (
               <Link
                 key={s.slug}

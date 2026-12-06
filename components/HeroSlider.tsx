@@ -7,13 +7,16 @@ import { CLAIMS, getWarrantyLabel } from "@/lib/data/claims";
 import { OFFER, isOfferActive } from "@/lib/data/offers";
 
 const SLIDES = [
-  { id: 1, tag: "Balcony Nets", imagePath: "/images/msn-balcony-safety-net-hyderabad-1.webp", alt: "Tightly tensioned translucent balcony safety mesh fitted across an apartment veranda" },
-  { id: 2, tag: "Balcony Invisible Grills", imagePath: "/images/msn-invisible-grill-balcony-hyderabad-1.webp", alt: "Slim SS316 stainless steel wires arranged vertically along a residential balcony" },
-  { id: 3, tag: "Window Invisible Grills", imagePath: "/images/msn-invisible-grill-window-hyderabad-1.webp", alt: "Thin nylon-sheathed SS316 window safety cables mounted beside sliding glass" },
-  { id: 4, tag: "Pigeon Control Mesh", imagePath: "/images/msn-pigeon-safety-net-hyderabad-1.webp", alt: "Fine anti-bird safety net enclosing a balcony soffit and utility wall" },
-  { id: 5, tag: "Child Stair & Balcony Nets", imagePath: "/images/msn-children-safety-net-hyderabad-1.webp", alt: "High-tensile safety mesh spanning open railing bars on a residential balcony" },
-  { id: 6, tag: "Pet Balcony Nets", imagePath: "/images/msn-pet-safety-net-hyderabad-1.webp", alt: "Full-height braided polymer balcony net enclosure suited for indoor pets" },
-  { id: 7, tag: "Fitment Crew", imagePath: "/images/msn-installation-team-hyderabad-1.webp", alt: "Technicians tensioning safety netting along a residential apartment facade" },
+  { id: 1, tag: "Balcony Safety Nets", imagePath: "/images/msn-balcony-safety-net-hyderabad-6.webp", alt: "Exterior view of taut white balcony safety netting enclosing a residential apartment rail" },
+  { id: 2, tag: "Balcony Invisible Grills", imagePath: "/images/msn-invisible-grill-balcony-hyderabad-3.webp", alt: "Slim SS316 marine steel balcony invisible grill cables framing an evening city skyline" },
+  { id: 3, tag: "Ceiling Cloth Hangers", imagePath: "/images/msn-cloth-hanger-hyderabad-2.webp", alt: "Six-rod stainless steel ceiling pulley cloth drying hanger fitted cleanly on a balcony soffit" },
+  { id: 4, tag: "Window Invisible Grills", imagePath: "/images/msn-invisible-grill-window-hyderabad-1.webp", alt: "Thin nylon-sheathed SS316 window safety cables mounted beside sliding glass" },
+  { id: 5, tag: "Building Bird Netting", imagePath: "/images/msn-building-safety-net-hyderabad-1.webp", alt: "Full-elevation anti-bird safety netting shielding multi-floor apartment windows and AC units" },
+  { id: 6, tag: "Duct & Shaft Netting", imagePath: "/images/msn-duct-area-safety-net-hyderabad-1.webp", alt: "Multi-storey apartment vertical duct shaft sealed with taut pigeon exclusion mesh" },
+  { id: 7, tag: "Child Stair & Balcony Nets", imagePath: "/images/msn-children-safety-net-hyderabad-1.webp", alt: "High-tensile safety mesh spanning open railing bars on a residential balcony" },
+  { id: 8, tag: "Pet Balcony Nets", imagePath: "/images/msn-pet-safety-net-hyderabad-1.webp", alt: "Full-height braided polymer balcony net enclosure suited for indoor pets" },
+  { id: 9, tag: "Grills + Cloth Hangers", imagePath: "/images/msn-balcony-grill-cloth-hanger-hyderabad-1.webp", alt: "Combined SS316 balcony invisible grill and ceiling pulley cloth hanger installation" },
+  { id: 10, tag: "Anti-Bird Parapet Spikes", imagePath: "/images/msn-bird-spikes-hyderabad-1.webp", alt: "Weather-resistant polycarbonate bird spikes lined neatly along a residential parapet wall" },
 ];
 
 const SLIDE_INTERVAL_MS = 3800;

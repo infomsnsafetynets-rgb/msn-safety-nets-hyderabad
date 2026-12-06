@@ -9,6 +9,7 @@ interface ServiceCardProps {
   category?: string;
   imagePath?: string;
   imageAlt?: string;
+  imagePosition?: string;
   featured?: boolean;
 }
 
@@ -19,6 +20,7 @@ export default function ServiceCard({
   category,
   imagePath,
   imageAlt,
+  imagePosition = "object-center",
   featured,
 }: ServiceCardProps) {
   const warrantyLabel = getWarrantyLabel();
@@ -36,7 +38,7 @@ export default function ServiceCard({
               src={imagePath}
               alt={imageAlt || title}
               fill
-              className="object-cover group-hover:scale-105 transition-transform duration-500"
+              className={`object-cover ${imagePosition} group-hover:scale-105 transition-transform duration-500`}
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               loading="lazy"
             />

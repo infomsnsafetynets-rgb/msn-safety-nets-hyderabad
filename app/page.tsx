@@ -20,10 +20,10 @@ export const metadata: Metadata = {
   alternates: { canonical: SITE.url },
 };
 
-const SERVICE_IMAGES: Record<string, { path: string; alt: string }> = {
+const SERVICE_IMAGES: Record<string, { path: string; alt: string; position?: string }> = {
   "balcony-safety-nets": {
-    path: "/images/msn-balcony-safety-net-hyderabad-1.webp",
-    alt: "High-tensile translucent balcony safety mesh fitted floor-to-ceiling on a residential apartment",
+    path: "/images/msn-balcony-safety-net-hyderabad-6.webp",
+    alt: "High-tensile white balcony safety net fitted floor-to-ceiling across a residential apartment",
   },
   "children-safety-nets": {
     path: "/images/msn-children-safety-net-hyderabad-1.webp",
@@ -38,7 +38,7 @@ const SERVICE_IMAGES: Record<string, { path: string; alt: string }> = {
     alt: "Low-visibility bird barrier netting spanning a concrete balcony and utility overhang",
   },
   "balcony-invisible-grills": {
-    path: "/images/msn-invisible-grill-balcony-hyderabad-1.webp",
+    path: "/images/msn-invisible-grill-balcony-hyderabad-3.webp",
     alt: "Vertical SS316 marine stainless steel cables tensioned inside balcony aluminum tracks",
   },
   "window-invisible-grills": {
@@ -46,8 +46,21 @@ const SERVICE_IMAGES: Record<string, { path: string; alt: string }> = {
     alt: "Slim nylon-coated SS316 window safety grill fitted neatly across sliding shutters",
   },
   "cloth-hangers": {
-    path: "/images/msn-balcony-safety-net-hyderabad-5.webp",
-    alt: "Open apartment utility balcony suitable for pulley-operated stainless steel cloth hangers",
+    path: "/images/msn-cloth-hanger-hyderabad-3.webp",
+    alt: "Resident lowering a ceiling-mounted stainless steel pulley cloth hanger with drying clothes",
+    position: "object-[center_28%]",
+  },
+  "pigeon-bird-spikes": {
+    path: "/images/msn-bird-spikes-hyderabad-1.webp",
+    alt: "UV-stabilized polycarbonate pigeon bird spikes fitted along a residential parapet wall",
+  },
+  "sports-nets": {
+    path: "/images/msn-sports-net-hyderabad-1.webp",
+    alt: "Large outdoor multi-sport turf enclosure wrapped with tall boundary and overhead sports netting",
+  },
+  "cricket-practice-nets": {
+    path: "/images/msn-cricket-practice-net-hyderabad-1.webp",
+    alt: "Enclosed green box cricket practice net lane rigged tightly over artificial turf",
   },
 };
 
@@ -56,6 +69,9 @@ export default function HomePage() {
   const netServices = SERVICES.filter((s) => s.category === "Safety Nets");
   const grillAndUtilityServices = SERVICES.filter(
     (s) => s.category === "Invisible Grills" || s.category === "Utility Solutions"
+  );
+  const specialtyServices = SERVICES.filter(
+    (s) => s.category === "Bird & Sports Solutions"
   );
 
   const faqItems = FAQS.map((item) => ({
@@ -111,7 +127,7 @@ export default function HomePage() {
               Tailored Netting &amp; Architectural Grills for {SITE.city} Flats and Villas
             </h2>
             <p className="mt-3 text-[#4B5563] text-sm md:text-base leading-relaxed">
-              Every opening in a modern home behaves differently—from breezy upper-floor balconies to sliding utility windows. Explore our two dedicated product lines below.
+              Every opening in a modern home behaves differently—from breezy upper-floor balconies to terrace sports turfs and parapet ledges. Explore our protection and utility product lines below.
             </p>
           </div>
 
@@ -167,6 +183,36 @@ export default function HomePage() {
                     featured={s.category === "Invisible Grills"}
                     imagePath={img?.path}
                     imageAlt={img?.alt}
+                    imagePosition={img?.position}
+                  />
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Bird Spikes & Sports Netting Group */}
+          <div>
+            <div className="flex items-center justify-between border-b border-gray-200 pb-3 mb-7">
+              <h3 className="text-xl md:text-2xl font-extrabold text-[#2B2F36]">
+                3. Bird Deterrent Spikes &amp; Sports Netting
+              </h3>
+              <span className="text-xs font-bold uppercase tracking-wider text-[#8F3822] bg-[#F4E8D8] px-3 py-1 rounded-full">
+                Ledge Spikes &amp; Practice Turfs
+              </span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {specialtyServices.map((s) => {
+                const img = SERVICE_IMAGES[s.slug];
+                return (
+                  <ServiceCard
+                    key={s.slug}
+                    title={s.title}
+                    description={s.shortDesc}
+                    slug={s.slug}
+                    category={s.category}
+                    imagePath={img?.path}
+                    imageAlt={img?.alt}
+                    imagePosition={img?.position}
                   />
                 );
               })}
@@ -245,10 +291,10 @@ export default function HomePage() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div>
               <span className="inline-block bg-[#F4E8D8] text-[#8F3822] border border-[#B5472D]/20 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">
-                Visual Applications
+                Recent Works
               </span>
               <h2 className="text-3xl md:text-4xl font-extrabold text-[#2B2F36] tracking-tight">
-                Inside Finished Balcony &amp; Window Setups
+                Recent Works &amp; Installed Setups
               </h2>
             </div>
             <Link
@@ -264,12 +310,18 @@ export default function HomePage() {
 
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {[
-              { src: "/images/msn-balcony-safety-net-hyderabad-1.webp", tag: "Balcony Safety Nets", alt: "Tensioned polymer safety mesh enclosing a residential balcony opening" },
-              { src: "/images/msn-invisible-grill-balcony-hyderabad-1.webp", tag: "Balcony Invisible Grills", alt: "Close-spaced vertical SS316 marine steel balcony invisible grill cables" },
+              { src: "/images/msn-balcony-safety-net-hyderabad-8.webp", tag: "Balcony Safety Nets", alt: "Bright daylight knotted balcony safety mesh enclosing an open residential veranda" },
+              { src: "/images/msn-invisible-grill-balcony-hyderabad-3.webp", tag: "Balcony Invisible Grills", alt: "Close-spaced vertical SS316 marine steel balcony invisible grill cables" },
+              { src: "/images/msn-cloth-hanger-hyderabad-2.webp", tag: "Ceiling Cloth Hangers", alt: "Ceiling pulley stainless steel cloth drying hanger mounted neatly overhead" },
+              { src: "/images/msn-cloth-hanger-hyderabad-4.webp", tag: "Twin-Bay Cloth Hangers", alt: "Dual ceiling-mounted pulley cloth hangers fitted side by side on a veranda" },
+              { src: "/images/msn-balcony-grill-cloth-hanger-hyderabad-1.webp", tag: "Grills + Cloth Hangers", alt: "Apartment balcony combining SS316 invisible grills with ceiling cloth hanger rods" },
+              { src: "/images/msn-cloth-hanger-hyderabad-1.webp", tag: "Veranda Pulley Hangers", alt: "Compact six-rod stainless steel ceiling cloth hanger fitted in a utility balcony" },
               { src: "/images/msn-invisible-grill-window-hyderabad-1.webp", tag: "Window Invisible Grills", alt: "Slim window invisible grill profile aligned beside residential glass panes" },
-              { src: "/images/msn-pigeon-safety-net-hyderabad-1.webp", tag: "Pigeon Safety Nets", alt: "Discreet anti-bird barrier mesh mounted across an open concrete facade" },
-              { src: "/images/msn-pet-safety-net-hyderabad-1.webp", tag: "Pet Safety Nets", alt: "Taut polymer balcony safety net built to keep indoor cats and dogs enclosed" },
-              { src: "/images/msn-children-safety-net-hyderabad-1.webp", tag: "Children Safety Nets", alt: "Protective smooth safety net spanning apartment balcony balusters" },
+              { src: "/images/msn-duct-area-safety-net-hyderabad-1.webp", tag: "Duct & Shaft Netting", alt: "Vertical apartment utility duct shaft sealed cleanly with anti-bird mesh" },
+              { src: "/images/msn-building-safety-net-hyderabad-1.webp", tag: "Building Bird Netting", alt: "Multi-floor apartment exterior protected against pigeons with full-height netting" },
+              { src: "/images/msn-bird-spikes-hyderabad-1.webp", tag: "Pigeon Bird Spikes", alt: "Polycarbonate bird deterrent spikes fastened along a terrace parapet ledge" },
+              { src: "/images/msn-sports-net-hyderabad-1.webp", tag: "Sports Nets", alt: "Outdoor multi-sport turf court enclosed with tall boundary and overhead sports netting" },
+              { src: "/images/msn-cricket-practice-net-hyderabad-1.webp", tag: "Cricket Practice Nets", alt: "Enclosed box cricket practice net cage rigged cleanly over outdoor turf" },
             ].map((item) => (
               <div
                 key={item.tag}

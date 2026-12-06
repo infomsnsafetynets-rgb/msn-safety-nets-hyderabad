@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/data/site";
@@ -78,6 +79,50 @@ export default function PigeonSafetyNetsPage() {
               <li><strong>External AC Compressor Niches:</strong> Wrap condenser bays cleanly while retaining full technician service clearance or easy-unhook flaps where requested.</li>
               <li><strong>Window Chajjas &amp; Recessed Shafts:</strong> Seal awkward vertical concrete alcoves where birds shelter during summer heat and monsoons.</li>
             </ul>
+          </div>
+
+          <div className="not-prose">
+            <h2 className="font-heading text-2xl font-extrabold text-[#2B2F36] mb-4">
+              Duct Area, Full-Facade &amp; Parapet Bird Control Views
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                {
+                  src: "/images/msn-duct-area-safety-net-hyderabad-1.webp",
+                  label: "Apartment Duct Area Netting",
+                  alt: "Multi-floor apartment vertical duct shaft enclosed with tensioned pigeon exclusion net",
+                },
+                {
+                  src: "/images/msn-building-safety-net-hyderabad-1.webp",
+                  label: "Multi-Storey Facade Bird Screen",
+                  alt: "Full exterior apartment wall and AC ledges covered with continuous bird barrier netting",
+                },
+                {
+                  src: "/images/msn-bird-spikes-hyderabad-1.webp",
+                  label: "Parapet Anti-Bird Spikes",
+                  alt: "Polycarbonate bird deterrent spikes mounted along an open terrace parapet wall",
+                },
+                {
+                  src: "/images/msn-bird-spikes-hyderabad-2.webp",
+                  label: "Ledge & Rail Bird Deterrent",
+                  alt: "Close-up of weather-resistant bird spikes preventing pigeons from perching on railings",
+                },
+              ].map((photo) => (
+                <div key={photo.src} className="rounded-2xl overflow-hidden border border-gray-200 bg-white shadow-2xs">
+                  <div className="relative aspect-[4/3] w-full bg-gray-100">
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 420px"
+                      className="object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <p className="px-4 py-2.5 text-xs font-bold text-[#2B2F36]">{photo.label}</p>
+                </div>
+              ))}
+            </div>
           </div>
 
           <div className="bg-[#F4E8D8]/60 rounded-2xl p-6 border border-[#B5472D]/20 not-prose">

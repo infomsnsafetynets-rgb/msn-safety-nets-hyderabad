@@ -17,6 +17,7 @@ interface ServicePageProps {
   relatedServices?: { title: string; slug: string }[];
   imagePath?: string;
   imageAlt?: string;
+  imagePosition?: string;
 }
 
 export default function ServicePageTemplate({
@@ -29,6 +30,7 @@ export default function ServicePageTemplate({
   relatedServices = [],
   imagePath,
   imageAlt,
+  imagePosition = "object-center",
 }: ServicePageProps) {
   const canonicalUrl = `${SITE.url}/${slug}`;
   const warrantyTitle = getWarrantyLabel();
@@ -98,7 +100,7 @@ export default function ServicePageTemplate({
                   alt={imageAlt || `${title} installation in ${SITE.city}`}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover"
+                  className={`object-cover ${imagePosition}`}
                   loading="lazy"
                 />
               </div>

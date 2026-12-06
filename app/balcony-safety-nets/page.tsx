@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/data/site";
@@ -44,8 +45,8 @@ export default function BalconySafetyNetsPage() {
       slug="balcony-safety-nets"
       heroHeadline={`Architectural Balcony Safety Nets Across ${SITE.city}`}
       heroSub={`Close parapet gaps and full balcony heights cleanly across ${SITE.serviceRegion}—preserving cross-breeze, natural daylight, and gated-society aesthetics.`}
-      imagePath="/images/msn-balcony-safety-net-hyderabad-1.webp"
-      imageAlt="High-tensile balcony safety net mesh installed floor-to-ceiling across an apartment railing"
+      imagePath="/images/msn-balcony-safety-net-hyderabad-6.webp"
+      imageAlt="Exterior view of floor-to-ceiling white balcony safety netting tensioned across an apartment rail"
       relatedServices={[
         { title: "Balcony Invisible Grills", slug: "balcony-invisible-grills" },
         { title: "Children Safety Nets", slug: "children-safety-nets" },
@@ -94,6 +95,45 @@ export default function BalconySafetyNetsPage() {
             <p>
               UV-inhibited high-density polyethylene engineered for sun-baked west-facing verandas, corner wind exposure, and long multi-bay spans.
             </p>
+          </div>
+
+          <div className="not-prose">
+            <h2 className="font-heading text-2xl font-extrabold text-[#2B2F36] mb-4">
+              Recent Balcony Safety Net Views
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              {[
+                {
+                  src: "/images/msn-balcony-safety-net-hyderabad-7.webp",
+                  label: "Clear Interior Sightline",
+                  alt: "View from inside an apartment balcony enclosed with tensioned safety mesh",
+                },
+                {
+                  src: "/images/msn-balcony-safety-net-hyderabad-8.webp",
+                  label: "Knotted Corridor Netting",
+                  alt: "Bright daylight knotted white safety netting anchored along a balcony railing",
+                },
+                {
+                  src: "/images/msn-balcony-safety-net-hyderabad-1.webp",
+                  label: "Full-Height Perimeter Screen",
+                  alt: "High-tensile balcony safety net rigged neatly from parapet rail to ceiling soffit",
+                },
+              ].map((photo) => (
+                <div key={photo.src} className="rounded-2xl overflow-hidden border border-gray-200 bg-white shadow-2xs">
+                  <div className="relative aspect-[4/3] w-full bg-gray-100">
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 280px"
+                      className="object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <p className="px-3.5 py-2.5 text-xs font-bold text-[#2B2F36]">{photo.label}</p>
+                </div>
+              ))}
+            </div>
           </div>
 
           <div className="bg-[#F4E8D8]/60 rounded-2xl p-6 border border-[#B5472D]/20 not-prose">

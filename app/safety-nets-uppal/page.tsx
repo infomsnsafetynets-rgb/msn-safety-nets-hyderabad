@@ -45,8 +45,8 @@ export default function UppalPage() {
       solutionsHeading="Safety & Utility Options for Uppal Residences"
       ctaTitle="Schedule a Home Survey Anywhere in Uppal"
       ctaSubtitle={`Reach ${SITE.name} on ${SITE.phoneDisplay} for on-site measurements, sample review, and an itemized quote in Uppal.`}
-      imageSrc="/images/msn-pigeon-safety-net-hyderabad-3.webp"
-      imageAlt="Fine-gauge pigeon exclusion and balcony safety netting installed cleanly in an Uppal utility veranda"
+      imageSrc="/images/msn-balcony-safety-net-hyderabad-8.webp"
+      imageAlt="Bright daylight view of knotted white balcony safety netting tensioned along an Uppal apartment rail"
       faqs={faqs}
       content={
         <div className="space-y-8">

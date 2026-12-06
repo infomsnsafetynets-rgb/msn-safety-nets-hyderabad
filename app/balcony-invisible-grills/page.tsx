@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/data/site";
@@ -45,8 +46,8 @@ export default function BalconyInvisibleGrillsPage() {
       slug="balcony-invisible-grills"
       heroHeadline={`Architectural SS316 Balcony Invisible Grills in ${SITE.city}`}
       heroSub={`Preserve wide lake, skyline, and courtyard views across ${SITE.serviceRegion} with slim 2mm marine-grade stainless cables anchored in rigid tracks.`}
-      imagePath="/images/msn-invisible-grill-balcony-hyderabad-1.webp"
-      imageAlt="Marine-grade SS316 vertical invisible grill wires mounted tightly along a balcony parapet"
+      imagePath="/images/msn-invisible-grill-balcony-hyderabad-3.webp"
+      imageAlt="Slim marine-grade SS316 vertical balcony invisible grill cables against an evening skyline"
       relatedServices={[
         { title: "Window Invisible Grills", slug: "window-invisible-grills" },
         { title: "Balcony Safety Nets", slug: "balcony-safety-nets" },
@@ -78,6 +79,40 @@ export default function BalconyInvisibleGrillsPage() {
               <li><strong>Marine SS316 Core &amp; Nylon Jacket:</strong> Engineered against Hyderabad monsoon dampness without flaking paint or orange rust streaks staining white parapet tiles.</li>
               <li><strong>Optional Bird-Spacing Tightening:</strong> Select closer wire gaps or combine with discreet perimeter mesh when keeping both children safe and balconies pigeon-free.</li>
             </ul>
+          </div>
+
+          <div className="not-prose">
+            <h2 className="font-heading text-2xl font-extrabold text-[#2B2F36] mb-4">
+              Balcony Grill &amp; Ceiling Hanger Combinations
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                {
+                  src: "/images/msn-invisible-grill-balcony-hyderabad-1.webp",
+                  label: "Slim Track Balcony Alignment",
+                  alt: "Vertical SS316 balcony invisible grill cables anchored cleanly along a parapet rail",
+                },
+                {
+                  src: "/images/msn-balcony-grill-cloth-hanger-hyderabad-1.webp",
+                  label: "Invisible Grills + Cloth Hanger",
+                  alt: "Balcony fitted with SS316 invisible grill wires alongside ceiling cloth hanger rods",
+                },
+              ].map((photo) => (
+                <div key={photo.src} className="rounded-2xl overflow-hidden border border-gray-200 bg-white shadow-2xs">
+                  <div className="relative aspect-[4/3] w-full bg-gray-100">
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 420px"
+                      className="object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <p className="px-4 py-2.5 text-xs font-bold text-[#2B2F36]">{photo.label}</p>
+                </div>
+              ))}
+            </div>
           </div>
 
           <div className="bg-[#F4E8D8]/60 rounded-2xl p-6 border border-[#B5472D]/20 not-prose">

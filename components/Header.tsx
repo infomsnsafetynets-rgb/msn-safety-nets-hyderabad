@@ -84,7 +84,7 @@ export default function Header() {
           }`}
         >
           {/* Brand Logo */}
-          <Logo tone="on-light" size="md" />
+          <Logo tone="on-light" size="md" priority />
 
           {/* Desktop Navigation */}
           <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-6 text-[14.5px] font-semibold text-[#2B2F36]">

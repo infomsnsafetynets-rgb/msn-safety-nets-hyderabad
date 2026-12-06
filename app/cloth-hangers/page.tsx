@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/data/site";
@@ -45,8 +46,9 @@ export default function ClothHangersPage() {
       slug="cloth-hangers"
       heroHeadline={`Ceiling Pulley Cloth Hangers Across ${SITE.city}`}
       heroSub={`Clear wet drying stands off your veranda tiles across ${SITE.serviceRegion} using easy-hoist stainless steel ceiling rods sized for modern flats.`}
-      imagePath="/images/msn-balcony-safety-net-hyderabad-5.webp"
-      imageAlt="Open residential balcony ceiling bay ready for ceiling-mounted pulley cloth hangers"
+      imagePath="/images/msn-cloth-hanger-hyderabad-3.webp"
+      imageAlt="Homeowner operating a ceiling-mounted stainless steel pulley cloth hanger with drying clothes"
+      imagePosition="object-[center_25%]"
       relatedServices={[
         { title: "Pigeon Safety Nets", slug: "pigeon-safety-nets" },
         { title: "Balcony Safety Nets", slug: "balcony-safety-nets" },
@@ -80,6 +82,50 @@ export default function ClothHangersPage() {
                 enclosures so clothes dry dust-free without bird droppings.
               </li>
             </ul>
+          </div>
+
+          <div className="not-prose">
+            <h2 className="font-heading text-2xl font-extrabold text-[#2B2F36] mb-4">
+              Installed Cloth Hanger &amp; Balcony Views
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                {
+                  src: "/images/msn-cloth-hanger-hyderabad-2.webp",
+                  label: "Open Balcony Six-Rod Setup",
+                  alt: "Six-rod stainless steel ceiling pulley cloth drying hanger installed neatly overhead",
+                },
+                {
+                  src: "/images/msn-cloth-hanger-hyderabad-1.webp",
+                  label: "Compact Veranda Pulley Set",
+                  alt: "Ceiling-mounted stainless steel pulley cloth hanger fitted inside a covered veranda",
+                },
+                {
+                  src: "/images/msn-cloth-hanger-hyderabad-4.webp",
+                  label: "Twin-Bay Ceiling Setup",
+                  alt: "Dual parallel stainless steel ceiling cloth hangers fitted side by side",
+                },
+                {
+                  src: "/images/msn-balcony-grill-cloth-hanger-hyderabad-1.webp",
+                  label: "Paired With Invisible Grills",
+                  alt: "Ceiling pulley cloth hanger installed alongside SS316 balcony invisible grills",
+                },
+              ].map((photo) => (
+                <div key={photo.src} className="rounded-2xl overflow-hidden border border-gray-200 bg-white shadow-2xs">
+                  <div className="relative aspect-[4/3] w-full bg-gray-100">
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 420px"
+                      className="object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <p className="px-4 py-2.5 text-xs font-bold text-[#2B2F36]">{photo.label}</p>
+                </div>
+              ))}
+            </div>
           </div>
 
           <div className="bg-[#F4E8D8]/60 rounded-2xl p-6 border border-[#B5472D]/20 not-prose">

@@ -3,7 +3,7 @@ import { getWarrantyLabel } from "./data/claims";
 
 export { SITE_URL, SITE as BUSINESS } from "./data/site";
 
-// Confirmed services only (7 offerings)
+// Confirmed services (10 offerings)
 export const SERVICES = [
   {
     slug: "balcony-safety-nets",
@@ -67,6 +67,33 @@ export const SERVICES = [
       "Ceiling-mounted stainless steel pulley cloth drying hangers with independent rod controls that free up balcony floor space.",
     icon: "hanger",
     keywords: ["cloth hangers hyderabad", "ceiling cloth drying hanger", "pulley cloth hanger balcony"],
+  },
+  {
+    slug: "pigeon-bird-spikes",
+    title: "Pigeon Bird Spikes",
+    category: "Bird & Sports Solutions",
+    shortDesc:
+      "Weather-resistant polycarbonate and stainless bird deterrent spikes for parapet ledges, AC canopies, and window sills.",
+    icon: "spikes",
+    keywords: ["pigeon bird spikes hyderabad", "anti bird spikes terrace ledge", "ac canopy bird spikes"],
+  },
+  {
+    slug: "sports-nets",
+    title: "Sports Nets",
+    category: "Bird & Sports Solutions",
+    shortDesc:
+      "High-impact braided HDPE boundary and overhead enclosure netting for apartment multi-sport courts, schools, and rooftops.",
+    icon: "sports",
+    keywords: ["sports nets hyderabad", "terrace sports netting", "court boundary ball stop net"],
+  },
+  {
+    slug: "cricket-practice-nets",
+    title: "Cricket Practice Nets",
+    category: "Bird & Sports Solutions",
+    shortDesc:
+      "Knotted UV-treated box cricket and batting practice net cages rigged neatly for turf grounds, academies, and terraces.",
+    icon: "cricket",
+    keywords: ["cricket practice nets hyderabad", "box cricket net installation", "turf cricket cage net"],
   },
 ] as const;
 

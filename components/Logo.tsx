@@ -7,27 +7,30 @@ interface LogoProps {
   tone?: "on-light" | "on-dark";
   size?: "sm" | "md";
   href?: string;
+  priority?: boolean;
 }
 
-export default function Logo({ tone = "on-light", size = "md", href = "/" }: LogoProps) {
-  const width = size === "sm" ? 176 : 210;
-  const height = size === "sm" ? 38 : 45;
+export default function Logo({ tone = "on-light", size = "md", href = "/", priority = false }: LogoProps) {
+  const sizeClass =
+    size === "sm"
+      ? "h-10 w-auto max-w-[150px]"
+      : "h-11 sm:h-12 lg:h-14 w-auto max-w-[155px] sm:max-w-[185px] lg:max-w-[205px]";
 
   const mark = (
     <span
       className={
         tone === "on-dark"
-          ? "inline-flex items-center rounded-xl bg-white px-3 py-1.5 shadow-sm transition-transform group-hover:scale-[1.02]"
+          ? "inline-flex items-center rounded-xl bg-white px-3.5 py-2 shadow-sm transition-transform group-hover:scale-[1.02]"
           : "inline-flex items-center transition-transform group-hover:scale-[1.02]"
       }
     >
       <Image
-        src="/images/logo/msn-logo-PLACEHOLDER.svg"
+        src="/images/logo/msn-logo.webp"
         alt={`${SITE.name} — ${SITE.city}`}
-        width={width}
-        height={height}
-        unoptimized
-        className="h-auto w-auto max-w-[185px] sm:max-w-[210px]"
+        width={780}
+        height={251}
+        priority={priority}
+        className={`${sizeClass} object-contain`}
       />
     </span>
   );

@@ -10,7 +10,7 @@ export interface ServiceEstimateRange {
   unit: "sq.ft";
 }
 
-// All 7 confirmed launch services
+// All 10 confirmed services
 export const SERVICE_ESTIMATE_RANGES: Record<string, ServiceEstimateRange> = {
   "balcony-safety-nets": { min: null, max: null, unit: "sq.ft" },
   "children-safety-nets": { min: null, max: null, unit: "sq.ft" },
@@ -19,6 +19,9 @@ export const SERVICE_ESTIMATE_RANGES: Record<string, ServiceEstimateRange> = {
   "balcony-invisible-grills": { min: null, max: null, unit: "sq.ft" },
   "window-invisible-grills": { min: null, max: null, unit: "sq.ft" },
   "cloth-hangers": { min: null, max: null, unit: "sq.ft" },
+  "pigeon-bird-spikes": { min: null, max: null, unit: "sq.ft" },
+  "sports-nets": { min: null, max: null, unit: "sq.ft" },
+  "cricket-practice-nets": { min: null, max: null, unit: "sq.ft" },
 };
 
 export function calculateEstimateRange(

@@ -45,8 +45,8 @@ export default function KharmanghatPage() {
       solutionsHeading="Popular Safety & Utility Setups in Kharmanghat"
       ctaTitle="Arrange Your Free Kharmanghat Site Inspection"
       ctaSubtitle={`Speak with ${SITE.name} on ${SITE.phoneDisplay} for on-site measurements and material samples anywhere around Kharmanghat.`}
-      imageSrc="/images/msn-balcony-safety-net-hyderabad-5.webp"
-      imageAlt="Residential veranda perimeter fitted with taut weather-tested balcony safety netting"
+      imageSrc="/images/msn-balcony-grill-cloth-hanger-hyderabad-1.webp"
+      imageAlt="Residential apartment balcony fitted with SS316 invisible grills and a ceiling pulley cloth hanger"
       faqs={faqs}
       content={
         <div className="space-y-8">

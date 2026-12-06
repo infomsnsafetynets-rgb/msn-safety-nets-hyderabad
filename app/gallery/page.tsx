@@ -1,10 +1,10 @@
-import Image from "next/image";
 import { SITE } from "@/lib/data/site";
 import { HAS_VERIFIED_PROJECTS, COMPLETED_PROJECTS } from "@/lib/data/projects";
 import { buildMetadata } from "@/lib/metadata";
 import { generateBreadcrumbSchema } from "@/lib/schema";
 import Breadcrumb from "@/components/Breadcrumb";
 import CTABanner from "@/components/CTABanner";
+import GalleryGrid, { type GalleryPhotoItem } from "@/components/GalleryGrid";
 
 export const metadata = buildMetadata({
   title: `Safety Nets & Invisible Grills Gallery`,
@@ -18,25 +18,41 @@ export const metadata = buildMetadata({
   ],
 });
 
-const GALLERY_ITEMS = [
-  { id: 1, title: "Balcony Fall Barrier Net", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-1.webp", alt: "Translucent balcony fall barrier netting rigged tightly from rail to ceiling soffit" },
-  { id: 2, title: "Upper-Floor Tensioned Mesh", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-2.webp", alt: "Upper-floor concrete balcony enclosed seamlessly with fine copolymer safety netting" },
-  { id: 3, title: "Copolymer Exterior Screen", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-3.webp", alt: "Weather-stabilized copolymer netting fastened neatly along an apartment facade" },
-  { id: 4, title: "Multi-Bay Apartment Rail Net", cat: "Children Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-4.webp", alt: "Multi-bay open apartment parapet covered with high-tensile perimeter netting" },
-  { id: 5, title: "Open Terrace Perimeter Netting", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-5.webp", alt: "Wide terrace opening screened vertically with tensioned outdoor safety net" },
-  { id: 6, title: "SS316 Balcony Cable Grills", cat: "Balcony Invisible Grills", path: "/images/msn-invisible-grill-balcony-hyderabad-1.webp", alt: "Architectural SS316 marine steel invisible grill cables lined up evenly across a balcony" },
-  { id: 7, title: "Slim Track Balcony Grills", cat: "Balcony Invisible Grills", path: "/images/msn-invisible-grill-balcony-hyderabad-2.webp", alt: "Compact anodized track assembly holding vertical SS316 balcony invisible grill strands" },
-  { id: 8, title: "Window Cable Protection Frame", cat: "Window Invisible Grills", path: "/images/msn-invisible-grill-window-hyderabad-1.webp", alt: "SS316 window invisible grill cables keeping open sliding glass bright and secure" },
-  { id: 9, title: "Sliding Casement Window Grill", cat: "Window Invisible Grills", path: "/images/msn-invisible-grill-window-hyderabad-2.webp", alt: "Horizontal and vertical SS316 invisible grill spanning a tall bedroom window bay" },
-  { id: 10, title: "Balcony Track & Anchor Detail", cat: "Invisible Grills", path: "/images/msn-invisible-grill-track-hyderabad-1.webp", alt: "Close-up of stainless steel anchor hardware and crisp aluminum invisible grill track alignment" },
-  { id: 11, title: "Balcony Bird Exclusion Mesh", cat: "Pigeon Safety Nets", path: "/images/msn-pigeon-safety-net-hyderabad-3.webp", alt: "Fine-gauge anti-bird screen preventing pigeons from entering an open utility veranda" },
-  { id: 12, title: "Staircase & Mezzanine Child Net", cat: "Children Safety Nets", path: "/images/msn-children-safety-net-hyderabad-1.webp", alt: "Smooth child protection safety mesh anchored along an apartment railing" },
-  { id: 13, title: "Window Sill Child Barrier", cat: "Children Safety Nets", path: "/images/msn-children-safety-net-hyderabad-2.webp", alt: "Tightly tensioned child barrier safety net mounted across a wide residential window" },
-  { id: 14, title: "Indoor Cat & Pet Enclosure", cat: "Pet Safety Nets", path: "/images/msn-pet-safety-net-hyderabad-1.webp", alt: "Dense perimeter-laced pet balcony safety net protecting curious cats and small dogs" },
-  { id: 15, title: "Panoramic Window SS316 Array", cat: "Window Invisible Grills", path: "/images/msn-invisible-grill-panoramic-hyderabad-1.webp", alt: "Panoramic floor-to-ceiling apartment window fitted with slim SS316 invisible grills" },
-  { id: 16, title: "Zero-Gap Pigeon Control Screen", cat: "Pigeon Safety Nets", path: "/images/msn-pigeon-safety-net-hyderabad-2.webp", alt: "Zero-gap perimeter bird netting stretched cleanly across an exterior apartment wall" },
-  { id: 17, title: "AC Ledge & Utility Bird Net", cat: "Pigeon Safety Nets", path: "/images/msn-pigeon-safety-net-hyderabad-1.webp", alt: "Pigeon barrier netting shielding utility balcony corners and split-AC condenser ledges" },
-  { id: 18, title: "Field Fitting Crew on Site", cat: "Installation Team", path: "/images/msn-installation-team-hyderabad-1.webp", alt: "Installation technicians fastening border tension rope and perimeter hooks on a balcony" },
+const GALLERY_ITEMS: GalleryPhotoItem[] = [
+  { id: 1, title: "Exterior Apartment Balcony Net", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-6.webp", alt: "Exterior view of taut white apartment balcony safety netting spanning floor to ceiling" },
+  { id: 2, title: "Night Skyline SS316 Invisible Grills", cat: "Balcony Invisible Grills", path: "/images/msn-invisible-grill-balcony-hyderabad-3.webp", alt: "Vertical SS316 marine steel balcony invisible grill cables framing an illuminated city skyline" },
+  { id: 3, title: "Six-Rod Balcony Ceiling Cloth Hanger", cat: "Cloth Hangers", path: "/images/msn-cloth-hanger-hyderabad-2.webp", alt: "Six-rod stainless steel ceiling pulley cloth hanger fitted cleanly on an apartment balcony" },
+  { id: 4, title: "Daylight Knotted Corridor Safety Net", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-8.webp", alt: "Bright daylight knotted white safety mesh tensioned along a residential balcony rail" },
+  { id: 5, title: "Balcony Invisible Grill + Cloth Hanger", cat: "Cloth Hangers", path: "/images/msn-balcony-grill-cloth-hanger-hyderabad-1.webp", alt: "Apartment balcony fitted with SS316 invisible grills and ceiling pulley cloth hanger rods" },
+  { id: 6, title: "Apartment Vertical Duct Area Netting", cat: "Pigeon & Duct Nets", path: "/images/msn-duct-area-safety-net-hyderabad-1.webp", alt: "Multi-storey apartment vertical duct shaft enclosed seamlessly with pigeon exclusion netting" },
+  { id: 7, title: "Full-Elevation Building Bird Netting", cat: "Pigeon & Duct Nets", path: "/images/msn-building-safety-net-hyderabad-1.webp", alt: "Entire multi-floor residential facade and AC ledges shielded with continuous bird safety mesh" },
+  { id: 8, title: "Resident Operating Ceiling Cloth Hanger", cat: "Cloth Hangers", path: "/images/msn-cloth-hanger-hyderabad-3.webp", alt: "Homeowner hoisting stainless steel ceiling cloth hanger rods loaded with sarees and linens" },
+  { id: 9, title: "Clear Interior Balcony Net Sightline", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-7.webp", alt: "Looking outward from inside a residential balcony secured with tensioned safety mesh" },
+  { id: 10, title: "Covered Veranda Pulley Cloth Hanger", cat: "Cloth Hangers", path: "/images/msn-cloth-hanger-hyderabad-1.webp", alt: "Ceiling-mounted stainless steel pulley drying rods installed along a covered veranda soffit" },
+  { id: 11, title: "Twin-Bay Ceiling Cloth Hanger Setup", cat: "Cloth Hangers", path: "/images/msn-cloth-hanger-hyderabad-4.webp", alt: "Double ceiling cloth hanger sets aligned side by side for large family laundry loads" },
+  { id: 12, title: "Parapet Anti-Bird Polycarbonate Spikes", cat: "Bird Spikes & Specialty", path: "/images/msn-bird-spikes-hyderabad-1.webp", alt: "Row of weather-stabilized polycarbonate bird spikes mounted along an apartment parapet wall" },
+  { id: 13, title: "Bird Deterrent Spikes on Balcony Ledge", cat: "Bird Spikes & Specialty", path: "/images/msn-bird-spikes-hyderabad-2.webp", alt: "Close-up of polycarbonate anti-bird spikes keeping pigeons off exterior ledges" },
+  { id: 14, title: "Outdoor Multi-Sport Turf Enclosure", cat: "Bird Spikes & Specialty", path: "/images/msn-sports-net-hyderabad-1.webp", alt: "Large outdoor turf play field enclosed with tall perimeter poles and overhead sports netting" },
+  { id: 15, title: "Outdoor Cricket Practice Net Cage", cat: "Bird Spikes & Specialty", path: "/images/msn-cricket-practice-net-hyderabad-1.webp", alt: "Full-enclosed green sports practice cricket net frame installed over artificial turf" },
+  { id: 16, title: "Monkey Protection Courtyard Netting", cat: "Bird Spikes & Specialty", path: "/images/msn-monkey-safety-net-hyderabad-1.webp", alt: "Heavy-duty overhead monkey exclusion safety net spanning an open residential setback" },
+  { id: 17, title: "Balcony Fall Barrier Net", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-1.webp", alt: "Translucent balcony fall barrier netting rigged tightly from rail to ceiling soffit" },
+  { id: 18, title: "Upper-Floor Tensioned Mesh", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-2.webp", alt: "Upper-floor concrete balcony enclosed seamlessly with fine copolymer safety netting" },
+  { id: 19, title: "Copolymer Exterior Screen", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-3.webp", alt: "Weather-stabilized copolymer netting fastened neatly along an apartment facade" },
+  { id: 20, title: "Multi-Bay Apartment Rail Net", cat: "Children & Pet Nets", path: "/images/msn-balcony-safety-net-hyderabad-4.webp", alt: "Multi-bay open apartment parapet covered with high-tensile perimeter netting" },
+  { id: 21, title: "Open Terrace Perimeter Netting", cat: "Balcony Safety Nets", path: "/images/msn-balcony-safety-net-hyderabad-5.webp", alt: "Wide terrace opening screened vertically with tensioned outdoor safety net" },
+  { id: 22, title: "SS316 Balcony Cable Grills", cat: "Balcony Invisible Grills", path: "/images/msn-invisible-grill-balcony-hyderabad-1.webp", alt: "Architectural SS316 marine steel invisible grill cables lined up evenly across a balcony" },
+  { id: 23, title: "Slim Track Balcony Grills", cat: "Balcony Invisible Grills", path: "/images/msn-invisible-grill-balcony-hyderabad-2.webp", alt: "Compact anodized track assembly holding vertical SS316 balcony invisible grill strands" },
+  { id: 24, title: "Window Cable Protection Frame", cat: "Window Invisible Grills", path: "/images/msn-invisible-grill-window-hyderabad-1.webp", alt: "SS316 window invisible grill cables keeping open sliding glass bright and secure" },
+  { id: 25, title: "Sliding Casement Window Grill", cat: "Window Invisible Grills", path: "/images/msn-invisible-grill-window-hyderabad-2.webp", alt: "Horizontal and vertical SS316 invisible grill spanning a tall bedroom window bay" },
+  { id: 26, title: "Balcony Track & Anchor Detail", cat: "Balcony Invisible Grills", path: "/images/msn-invisible-grill-track-hyderabad-1.webp", alt: "Close-up of stainless steel anchor hardware and crisp aluminum invisible grill track alignment" },
+  { id: 27, title: "Balcony Bird Exclusion Mesh", cat: "Pigeon & Duct Nets", path: "/images/msn-pigeon-safety-net-hyderabad-3.webp", alt: "Fine-gauge anti-bird screen preventing pigeons from entering an open utility veranda" },
+  { id: 28, title: "Staircase & Mezzanine Child Net", cat: "Children & Pet Nets", path: "/images/msn-children-safety-net-hyderabad-1.webp", alt: "Smooth child protection safety mesh anchored along an apartment railing" },
+  { id: 29, title: "Window Sill Child Barrier", cat: "Children & Pet Nets", path: "/images/msn-children-safety-net-hyderabad-2.webp", alt: "Tightly tensioned child barrier safety net mounted across a wide residential window" },
+  { id: 30, title: "Indoor Cat & Pet Enclosure", cat: "Children & Pet Nets", path: "/images/msn-pet-safety-net-hyderabad-1.webp", alt: "Dense perimeter-laced pet balcony safety net protecting curious cats and small dogs" },
+  { id: 31, title: "Panoramic Window SS316 Array", cat: "Window Invisible Grills", path: "/images/msn-invisible-grill-panoramic-hyderabad-1.webp", alt: "Panoramic floor-to-ceiling apartment window fitted with slim SS316 invisible grills" },
+  { id: 32, title: "Zero-Gap Pigeon Control Screen", cat: "Pigeon & Duct Nets", path: "/images/msn-pigeon-safety-net-hyderabad-2.webp", alt: "Zero-gap perimeter bird netting stretched cleanly across an exterior apartment wall" },
+  { id: 33, title: "AC Ledge & Utility Bird Net", cat: "Pigeon & Duct Nets", path: "/images/msn-pigeon-safety-net-hyderabad-1.webp", alt: "Pigeon barrier netting shielding utility balcony corners and split-AC condenser ledges" },
+  { id: 34, title: "Field Fitting Crew on Site", cat: "Installation Team", path: "/images/msn-installation-team-hyderabad-1.webp", alt: "Installation technicians fastening border tension rope and perimeter hooks on a balcony" },
 ];
 
 export default function GalleryPage() {
@@ -66,31 +82,7 @@ export default function GalleryPage() {
 
       <section className="py-16 bg-[#FAFAFA]">
         <div className="max-w-7xl mx-auto px-4 space-y-12">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-            {GALLERY_ITEMS.map((item) => (
-              <div
-                key={item.id}
-                className="group overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-2xs transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#B5472D]/35"
-              >
-                <div className="relative aspect-[4/3] w-full bg-gray-100">
-                  <Image
-                    src={item.path}
-                    alt={item.alt}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    loading="lazy"
-                  />
-                </div>
-                <div className="border-t border-gray-100 px-5 py-4">
-                  <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#8F3822] bg-[#F4E8D8] px-2.5 py-0.5 rounded-full mb-1.5">
-                    {item.cat}
-                  </span>
-                  <p className="text-sm font-extrabold text-[#2B2F36]">{item.title}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <GalleryGrid items={GALLERY_ITEMS} />
 
           {HAS_VERIFIED_PROJECTS && COMPLETED_PROJECTS.length > 0 && (
             <div className="pt-8 border-t border-gray-200">

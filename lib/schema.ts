@@ -31,7 +31,7 @@ export function generateLocalBusinessSchema() {
     url: SITE.url,
     telephone: SITE.phoneDisplay,
     email: SITE.email,
-    logo: `${SITE.url}/images/logo/msn-logo-PLACEHOLDER.svg`,
+    logo: `${SITE.url}/images/logo/msn-logo.webp`,
     image: `${SITE.url}/images/msn-og-image.png`,
     currenciesAccepted: "INR",
     paymentAccepted: "UPI, Bank Transfer, Cash",
